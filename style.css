@@ -148,3 +148,123 @@ nav ul li a:hover {
     color: orange;
 }
 
+/* RESET */
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f7;
+    color: #333;
+}
+
+/* NAVIGATION BAR */
+nav {
+    width: 100%;
+    background: #222;
+    padding: 15px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #04a4f4;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 40px;
+    text-align: center;
+    min-height: 100vh;
+    opacity: 0;
+    animation: fadeIn 1.2s forwards;
+}
+
+section h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #222;
+}
+
+section p {
+    font-size: 20px;
+    line-height: 32px;
+}
+
+/* BACKGROUND COLORS */
+#home {
+    background: #ffffff; /* light blue */
+}
+
+#about {
+    background: #fff3e0; /* light orange */
+}
+
+#skills {
+    background: #e8f5e9; /* light green */
+}
+
+#works {
+    background: #fce4ec; /* light pink */
+}
+
+#contact {
+    background: #ede7f6; /* light purple */
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    nav ul li a {
+        font-size: 20px;
+    }
+
+    section {
+        padding: 120px 20px;
+    }
+
+    section h1 {
+        font-size: 35px;
+    }
+
+    section p {
+        font-size: 18px;
+    }
+}
